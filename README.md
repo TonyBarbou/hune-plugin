@@ -13,14 +13,7 @@ Claude answers with departure and arrival times, operators and changes. It says 
 
 ## What is inside
 
-- `.mcp.json` connects to Hune's MCP server at `https://mcp.hune.app/listed`. It needs no account or key.
-- `skills/european-train-trips` tells Claude which Hune tool to use and how to report the result.
-
-The server has five read-only tools: `plan_trip`, `find_train`, `check_itinerary`, `find_place` and `show_trip`. The plugin has no hooks or scripts and installs no packages.
-
-## Set up
-
-On claude.ai and in Cowork, add the plugin, open its Connectors tab and connect Hune. In Claude Code the connection loads with the plugin.
+Hune has five read-only tools: `plan_trip`, `find_train`, `check_itinerary`, `find_place` and `show_trip`.
 
 ## Data
 
