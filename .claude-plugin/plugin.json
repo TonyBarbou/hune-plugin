@@ -1,8 +1,8 @@
 {
   "name": "hune",
   "displayName": "Hune",
-  "version": "1.0.1",
-  "description": "Train, night train, coach and ferry journeys across Europe, and how each train ran lately.",
+  "version": "1.0.2",
+  "description": "Train, night train, coach and ferry journeys across Europe, and how each train ran lately. Ask Claude about a route, a train number or a plan you already have. You get departure times, changes and a link to book.",
   "author": {
     "name": "Hune",
     "email": "contact@hune.app",

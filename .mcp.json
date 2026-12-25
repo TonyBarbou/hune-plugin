@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "hune": {
+    "Hune": {
       "type": "http",
       "url": "https://mcp.hune.app/listed"
     }

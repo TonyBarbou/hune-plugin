@@ -1,6 +1,6 @@
 ---
-name: european-train-trips
-description: Plan or check a trip between European towns by train, night train, coach or ferry with Hune. Use when someone asks how to get from one European town to another overland, wants departure times, changes or operators, asks whether a train is often late or a connection is realistic, names a train by its number, or shares an itinerary to verify.
+name: plan-and-check-trips
+description: Plan or check a trip across Europe with Hune. Covers trains, night trains, coaches and ferries. Use when someone asks how to get from one European town to another overland, wants departure times, changes or operators, asks whether a train is often late or a connection is realistic, names a train by its number, or shares an itinerary to verify.
 ---
 
 # European train trips with Hune
