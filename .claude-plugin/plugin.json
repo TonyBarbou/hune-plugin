@@ -11,7 +11,7 @@
   "homepage": "https://hune.app/",
   "license": "MIT",
   "keywords": ["train", "night train", "coach", "ferry", "rail", "Europe", "timetable", "trip planner", "itinerary", "punctuality"],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://hune.app/assistants/",
   "supportUrl": "https://hune.app/assistants/",
   "privacyPolicyUrl": "https://hune.app/privacy/",
