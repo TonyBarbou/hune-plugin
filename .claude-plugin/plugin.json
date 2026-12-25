@@ -1,0 +1,19 @@
+{
+  "name": "hune",
+  "displayName": "Hune",
+  "version": "1.0.0",
+  "description": "Train, night train, coach and ferry journeys across Europe, and how each train ran lately.",
+  "author": {
+    "name": "Hune",
+    "email": "contact@hune.app",
+    "url": "https://hune.app"
+  },
+  "homepage": "https://hune.app/",
+  "license": "MIT",
+  "keywords": ["train", "night train", "coach", "ferry", "rail", "Europe", "timetable", "trip planner", "itinerary", "punctuality"],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://hune.app/assistants/",
+  "supportUrl": "https://hune.app/assistants/",
+  "privacyPolicyUrl": "https://hune.app/privacy/",
+  "termsOfServiceUrl": "https://hune.app/terms/"
+}
